@@ -1,0 +1,240 @@
+/* ======================================================== */
+/* SECTION 1: THEME COLORS & FONTS                          */
+/* [EDIT HERE] Change colors once here to update whole site */
+/* ======================================================== */
+:root {
+    --primary-color: #2c3e50;   /* Navbar & Button color */
+    --accent-color: #1abc9c;    /* Active tab & Card border color */
+    --bg-color: #f4f6f8;        /* Page background color */
+    --text-color: #333333;      /* Main text color */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+/* ======================================================== */
+/* SECTION 2: NAVIGATION BAR & STORE LOGO                   */
+/* [EDIT HERE] Change width/height in .store-logo to resize */
+/* ======================================================== */
+.navbar {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.store-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.navbar a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.navbar a.active, .navbar a:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.btn-logout {
+    background-color: #e74c3c;
+    color: white !important;
+}
+
+.btn-logout:hover {
+    background-color: #c0392b !important;
+}
+
+/* ======================================================== */
+/* SECTION 3: SUMMARY CARDS & CONTENT BOXES                 */
+/* ======================================================== */
+.summary-boxes {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-left: 5px solid var(--accent-color);
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    color: #666;
+}
+
+.card p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* ======================================================== */
+/* SECTION 4: FORMS & BUTTONS                               */
+/* ======================================================== */
+.inline-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.inline-form input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex: 1;
+}
+
+.bill-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+.bill-form input, .bill-form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--accent-color);
+}
+
+.btn-reset {
+    background-color: #7f8c8d;
+    color: white;
+    padding: 9px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* ======================================================== */
+/* SECTION 5: TABLES & STATUS BADGES                        */
+/* ======================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f8f9fa;
+}
+
+.in-stock {
+    color: green;
+    font-weight: bold;
+}
+
+.low-stock {
+    color: #d35400;
+    font-weight: bold;
+}
+
+.out-stock, .error {
+    color: red;
+    font-weight: bold;
+}
+
+.receipt {
+    border: 2px dashed var(--primary-color);
+}
+
+/* ======================================================== */
+/* SECTION 6: ADMIN LOGIN PAGE                              */
+/* ======================================================== */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 380px;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-header h2 {
+    margin: 10px 0 5px 0;
+    color: var(--primary-color);
+}
+
+.login-header p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
